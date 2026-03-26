@@ -1,0 +1,211 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    .value-updated {
+        animation: flash 0.4s ease-in-out;
+    }
+
+    @keyframes flash {
+        0%   { background-color: #fff3cd; }
+        100% { background-color: transparent; }
+    }
+</style>
+
+<div class="container-fluid">
+
+    <h2 class="fw-bold mb-4 text-center text-primary">
+        Health Monitoring Dashboard
+    </h2>
+
+    <!-- ================= SENSOR VALUES ================= -->
+    <div class="row">
+
+        <!-- Temperature -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 shadow-sm bg-white text-center rounded-4">
+                <h5 class="fw-bold">🌡 Temperature</h5>
+                <h2 id="temp_value" class="fw-bold text-primary">-- °C</h2>
+                <p class="text-muted mb-0">Latest update</p>
+            </div>
+        </div>
+
+        <!-- Heart Rate -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 shadow-sm bg-white text-center rounded-4">
+                <h5 class="fw-bold">❤️ Heart Rate</h5>
+                <h2 id="heart_value" class="fw-bold text-danger">-- BPM</h2>
+                <p class="text-muted mb-0">Latest update</p>
+            </div>
+        </div>
+
+        <!-- SpO2 -->
+        <div class="col-md-4 mb-4">
+            <div class="p-4 shadow-sm bg-white text-center rounded-4">
+                <h5 class="fw-bold">🩸 SpO₂</h5>
+                <h2 id="spo2_value" class="fw-bold text-success">-- %</h2>
+                <p class="text-muted mb-0">Latest update</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ================= FALL DETECTION ================= -->
+    <div class="row">
+        <div class="col-md-12">
+            <div class="p-4 shadow-sm bg-white text-center rounded-4">
+                <h5 class="fw-bold">⚠ Fall Detection</h5>
+                <h2 id="fall_status" class="fw-bold text-secondary">
+                    Checking...
+                </h2>
+                <p class="text-muted mb-0">Last 30 seconds</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+const tempElem  = document.getElementById("temp_value");
+const heartElem = document.getElementById("heart_value");
+const spo2Elem  = document.getElementById("spo2_value");
+const fallElem  = document.getElementById("fall_status");
+
+function animateChange(elem, newValue) {
+    if (elem.innerText !== newValue) {
+        elem.innerText = newValue;
+        elem.classList.add("value-updated");
+        setTimeout(() => elem.classList.remove("value-updated"), 400);
+    }
+}
+
+
+function updateNotifications(notifications) {
+    const list = document.getElementById("alert_list");
+    if (!list) return;
+
+    while (list.children.length > 1) {
+        list.removeChild(list.children[1]);
+    }
+
+    if (!notifications || notifications.length === 0) {
+        const li = document.createElement('li');
+        li.className = 'text-muted px-3 py-3 text-center';
+        li.textContent = 'No recent alerts';
+        list.appendChild(li);
+        return;
+    }
+
+    // Limit 10 notifications
+    const maxAlerts = 10;
+    const alertsToShow = notifications.slice(0, maxAlerts);
+
+    alertsToShow.forEach((n, index) => {
+        const li = document.createElement('li');
+
+        // main context
+        const a = document.createElement('a');
+        a.className = 'dropdown-item d-flex flex-column py-2 px-3';
+        a.href = '#';
+        a.style.borderBottom = '1px solid #e6ecf1ff'; 
+
+        if (index === alertsToShow.length - 1) {
+            a.style.borderBottom = 'none';
+        }
+
+
+        const messageDiv = document.createElement('div');
+        messageDiv.className = 'd-flex align-items-center mb-1';
+
+        const icon = document.createElement('span');
+        icon.className = 'me-2 fs-5';
+        icon.innerHTML = getAlertIcon(n.message); 
+
+        const messageText = document.createElement('strong');
+        messageText.textContent = stripEmoji(n.message);
+
+        messageText.style.fontSize = '0.95rem';
+
+        messageDiv.appendChild(icon);
+        messageDiv.appendChild(messageText);
+
+        const time = document.createElement('small');
+        time.className = 'text-muted';
+        time.style.fontSize = '0.8rem';
+        time.textContent = n.timestamp || n.time || 'Just now';
+
+        a.appendChild(messageDiv);
+        a.appendChild(time);
+
+        li.appendChild(a);
+        list.appendChild(li);
+    });
+
+    list.style.maxHeight = '400px';
+    list.style.overflowY = 'auto';
+}
+
+function stripEmoji(text) {
+    return text
+        .replace(/\uFE0F/g, '')
+        .replace(/[\u{1F300}-\u{1FAFF}]/gu, '')
+        .replace(/\u26A0/g, '')
+        .replace(/\u{1FA78}/gu, '')
+        .trim();
+}
+
+
+function getAlertIcon(message) {
+    if (message.includes('Fall')) {
+        return '⚠️';
+    }
+    if (message.includes('SpO₂')) {
+        return '🩸';
+    }
+    if (message.includes('Heart')) {
+        return '❤️';
+    }
+    if (message.includes('Temperature')) {
+        return '🌡️';
+    }
+    return '';
+}
+
+function emergencyPopup(alerts) {
+    if (alerts.length === 0) return;
+
+    if (alerts.some(a => a.includes("Fall") || a.includes("SpO₂"))) {
+        alert("⚠️ EMERGENCY ALERT!\n\n" + alerts.join("\n"));
+    }
+}
+
+function updateData() {
+    fetch("/api/latest/")
+        .then(res => res.json())
+        .then(d => {
+            if (d.error) return;
+
+            animateChange(tempElem,  d.temperature + " °C");
+            animateChange(heartElem, d.heart_rate + " BPM");
+            animateChange(spo2Elem,  d.spo2 + " %");
+
+            if (d.fall_detected) {
+                animateChange(fallElem, "Fall detected !!!");
+                fallElem.className = "fw-bold text-danger";
+            } else {
+                animateChange(fallElem, "No fall detected");
+                fallElem.className = "fw-bold text-success";
+            }
+
+            updateNotifications(d.notifications);
+            emergencyPopup(d.alerts);
+        })
+        .catch(err => console.log(err));
+}
+
+setInterval(updateData, 2000);
+updateData();
+</script>
+
+{% endblock content %}

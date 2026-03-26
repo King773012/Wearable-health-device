@@ -1,0 +1,2 @@
+source D:/Wearable health device/Src/build/bootloader/gdbinit/symbols
+source D:/Wearable health device/Src/build/bootloader/gdbinit/connect

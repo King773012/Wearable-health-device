@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=3V3 Pin=R8-2
+Removed Pin From Net: NetName=3V3 Pin=R9-2
+Removed Pin From Net: NetName=GND Pin=U4-2
+Removed Pin From Net: NetName=3V3 Pin=U4-5
+Removed Member From Class: ClassName=Sensor Member=R8
+Removed Member From Class: ClassName=Sensor Member=R9
+Change Component Footprint: Designator=U4 Old Footprint=TMP117 New Footprint=MCP9808-MSOP8
+Change Component Comment : Designator=U4 Old Comment=TMP117 New Comment=MCP9808
+Added Pin To Net: NetName=SDA Pin=U4-1
+Added Pin To Net: NetName=SCL Pin=U4-2
+Added Pin To Net: NetName=3V3 Pin=U4-8

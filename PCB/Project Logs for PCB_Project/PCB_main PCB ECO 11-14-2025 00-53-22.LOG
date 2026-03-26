@@ -1,0 +1,85 @@
+Change Designator: Invalid Designator
+Added Component: Designator=C21(CAP_SMD-0402)
+Added Component: Designator=C22(CAP_SMD-0603)
+Added Component: Designator=C23(CAP_SMD-0402)
+Added Component: Designator=C24(CAP_SMD-0402)
+Added Component: Designator=C25(CAP_SMD-0402)
+Added Component: Designator=J1(PAD_Battery)
+Added Component: Designator=J2(PAD_OLED)
+Added Component: Designator=R18(RES_SMD_0402)
+Added Component: Designator=R19(RES_SMD_0402)
+Added Component: Designator=R20(RES_SMD_0402)
+Added Component: Designator=U7(DW01A)
+Added Component: Designator=U8(FS8205A)
+Added Component: Designator=U9(TP4056-SOP8)
+Added Component: Designator=U10(RT9013_SOT-23-5)
+Added Pin To Net: NetName=3V3 Pin=C22-2
+Added Pin To Net: NetName=Vbus_in Pin=C23-1
+Added Pin To Net: NetName=3V3 Pin=C23-2
+Added Pin To Net: NetName=3V3 Pin=C24-2
+Added Pin To Net: NetName=3V3 Pin=C25-1
+Added Pin To Net: NetName=3V3 Pin=C25-2
+Added Pin To Net: NetName=3V3 Pin=J2-1
+Added Pin To Net: NetName=3V3 Pin=J2-2
+Added Pin To Net: NetName=3V3 Pin=R19-1
+Added Pin To Net: NetName=3V3 Pin=R20-1
+Added Pin To Net: NetName=3V3 Pin=U8-2
+Added Pin To Net: NetName=3V3 Pin=U8-3
+Added Pin To Net: NetName=3V3 Pin=U9-1
+Added Pin To Net: NetName=3V3 Pin=U9-3
+Added Pin To Net: NetName=Vbus_in Pin=U9-4
+Added Pin To Net: NetName=Vbus_in Pin=U9-8
+Added Pin To Net: NetName=3V3 Pin=U9-9
+Added Pin To Net: NetName=3V3 Pin=U10-2
+Added Pin To Net: NetName=3V3 Pin=U10-5
+Change Net Name : Old Net Name=Net*_A5 New Net Name=Net_A5
+Change Net Name : Old Net Name=Net*_B5 New Net Name=Net_B5
+Added Pin To Net: NetName=BAT+ Pin=C22-1
+Added Pin To Net: NetName=BAT+ Pin=C24-1
+Added Pin To Net: NetName=BAT+ Pin=J1-1
+Added Pin To Net: NetName=BAT+ Pin=R18-2
+Added Pin To Net: NetName=BAT+ Pin=U9-5
+Added Pin To Net: NetName=BAT+ Pin=U10-1
+Added Pin To Net: NetName=BAT+ Pin=U10-3
+Added Net: Name=BAT+
+Added Pin To Net: NetName=BAT- Pin=C21-1
+Added Pin To Net: NetName=BAT- Pin=J1-2
+Added Pin To Net: NetName=BAT- Pin=U7-6
+Added Pin To Net: NetName=BAT- Pin=U8-6
+Added Pin To Net: NetName=BAT- Pin=U8-7
+Added Net: Name=BAT-
+Added Pin To Net: NetName=NetC21_2 Pin=C21-2
+Added Pin To Net: NetName=NetC21_2 Pin=R18-1
+Added Pin To Net: NetName=NetC21_2 Pin=U7-5
+Added Net: Name=NetC21_2
+Added Pin To Net: NetName=NetR19_2 Pin=R19-2
+Added Pin To Net: NetName=NetR19_2 Pin=U7-2
+Added Net: Name=NetR19_2
+Added Pin To Net: NetName=NetR20_2 Pin=R20-2
+Added Pin To Net: NetName=NetR20_2 Pin=U9-2
+Added Net: Name=NetR20_2
+Added Pin To Net: NetName=NetU7_1 Pin=U7-1
+Added Pin To Net: NetName=NetU7_1 Pin=U8-5
+Added Net: Name=NetU7_1
+Added Pin To Net: NetName=NetU7_3 Pin=U7-3
+Added Pin To Net: NetName=NetU7_3 Pin=U8-4
+Added Net: Name=NetU7_3
+Added Pin To Net: NetName=NetU8_1 Pin=U8-1
+Added Pin To Net: NetName=NetU8_1 Pin=U8-8
+Added Net: Name=NetU8_1
+Added Member To Class: ClassName=MCU_POWER Member=Component C14 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C21 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C22 10uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C23 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C24 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C25 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component J1 BATTERY
+Added Member To Class: ClassName=MCU_POWER Member=Component J2 OLED_0.93
+Added Member To Class: ClassName=MCU_POWER Member=Component R15 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R18 100R
+Added Member To Class: ClassName=MCU_POWER Member=Component R19 1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R20 1.2k
+Added Member To Class: ClassName=MCU_POWER Member=Component U7 DW01A
+Added Member To Class: ClassName=MCU_POWER Member=Component U8 FS8205A
+Added Member To Class: ClassName=MCU_POWER Member=Component U9 TP4056
+Added Member To Class: ClassName=MCU_POWER Member=Component U10 RT9013

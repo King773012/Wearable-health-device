@@ -1,0 +1,35 @@
+Change Component Designator: OldDesignator=C? NewDesignator=C10
+Change Component Designator: OldDesignator=C? NewDesignator=C11
+Change Component Designator: OldDesignator=C? NewDesignator=C13
+Change Component Designator: OldDesignator=C? NewDesignator=C14
+Change Component Designator: OldDesignator=C? NewDesignator=C15
+Change Component Designator: OldDesignator=C? NewDesignator=C16
+Change Component Designator: OldDesignator=C? NewDesignator=C17
+Change Component Designator: OldDesignator=C? NewDesignator=C18
+Change Component Designator: OldDesignator=C? NewDesignator=C19
+Change Component Designator: OldDesignator=C? NewDesignator=C20
+Change Component Designator: OldDesignator=R? NewDesignator=R10
+Change Component Designator: OldDesignator=R? NewDesignator=R11
+Change Component Designator: OldDesignator=R? NewDesignator=R12
+Change Component Designator: OldDesignator=R? NewDesignator=R13
+Change Component Designator: OldDesignator=R? NewDesignator=R14
+Change Component Designator: OldDesignator=R? NewDesignator=R15
+Change Component Designator: OldDesignator=R? NewDesignator=R16
+Change Component Designator: OldDesignator=R? NewDesignator=R17
+Change Net Name : Old Net Name=NetC?_1 New Net Name=NetC17_1
+Added Member To Class: ClassName=MCU_POWER Member=Component C10 15pF
+Added Member To Class: ClassName=MCU_POWER Member=Component C11 15pF
+Added Member To Class: ClassName=MCU_POWER Member=Component C14 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C15 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C16 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C17 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C18 10nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C19 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C20 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component R10 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R12 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R13 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R14 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R15 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R16 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R17 5.1k

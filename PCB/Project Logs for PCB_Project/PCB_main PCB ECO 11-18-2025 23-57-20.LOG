@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=3V3 Pin=R6-2
+Removed Pin From Net: NetName=3V3 Pin=R7-2
+Removed Member From Class: ClassName=Sensor Member=R6
+Removed Member From Class: ClassName=Sensor Member=R7

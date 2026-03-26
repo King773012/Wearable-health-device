@@ -1,0 +1,100 @@
+Change Component Footprint: Designator=U? Old Footprint=ESP32_S3 New Footprint=ESP32-C3_HS-33N
+Change Component Comment : Designator=U? Old Comment=ESP32_S3 New Comment=ESP32_C3
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD_0201)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Component: Designator=R?(RES_SMD_0201)
+Added Pin To Net: NetName=3V3 Pin=C1-1
+Added Pin To Net: NetName=3V3 Pin=C2-2
+Added Pin To Net: NetName=3V3 Pin=C3-2
+Added Pin To Net: NetName=3V3 Pin=C4-2
+Added Pin To Net: NetName=3V3 Pin=C5-1
+Added Pin To Net: NetName=3V3 Pin=C6-2
+Added Pin To Net: NetName=3V3 Pin=C7-2
+Added Pin To Net: NetName=3V3 Pin=C8-2
+Added Pin To Net: NetName=3V3 Pin=C9-2
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=U1-1
+Added Pin To Net: NetName=3V3 Pin=U1-11
+Added Pin To Net: NetName=3V3 Pin=U1-18
+Added Pin To Net: NetName=3V3 Pin=U2-1
+Added Pin To Net: NetName=3V3 Pin=U3-4
+Added Pin To Net: NetName=3V3 Pin=U3-12
+Added Pin To Net: NetName=3V3 Pin=U4-2
+Added Pin To Net: NetName=3V3 Pin=U4-4
+Added Pin To Net: NetName=3V3 Pin=U?-2
+Added Pin To Net: NetName=3V3 Pin=U?-3
+Added Pin To Net: NetName=3V3 Pin=U?-11
+Added Pin To Net: NetName=3V3 Pin=U?-17
+Added Pin To Net: NetName=3V3 Pin=U?-31
+Added Pin To Net: NetName=3V3 Pin=U?-32
+Added Pin To Net: NetName=3V3 Pin=U?-33
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=U?-18
+Added Net: Name=NetC?_1
+Added Pin To Net: NetName=USBD_N Pin=U?-25
+Added Net: Name=USBD_N
+Added Pin To Net: NetName=USBD_P Pin=U?-26
+Added Net: Name=USBD_P
+Added Pin To Net: NetName=XTAL_N Pin=C?-1
+Added Pin To Net: NetName=XTAL_N Pin=U?-29
+Added Net: Name=XTAL_N
+Added Pin To Net: NetName=XTAL_P Pin=C?-1
+Added Pin To Net: NetName=XTAL_P Pin=U?-30
+Added Net: Name=XTAL_P
+Added Differential Pair: Name=USBD
+Added Differential Pair: Name=XTAL
+Added Member To Class: ClassName=MCU Member=Component C? 1uF
+Added Member To Class: ClassName=MCU Member=Component C? 100nF
+Added Member To Class: ClassName=MCU Member=Component C? 1uF
+Added Member To Class: ClassName=MCU Member=Component C? 100nF
+Added Member To Class: ClassName=MCU Member=Component C? 100nF
+Added Member To Class: ClassName=MCU Member=Component C? 10u
+Added Member To Class: ClassName=MCU Member=Component C? 1uF
+Added Member To Class: ClassName=MCU Member=Component C? 10nF
+Added Member To Class: ClassName=MCU Member=Component C? 1uF
+Added Member To Class: ClassName=MCU Member=Component C? 10u
+Added Member To Class: ClassName=MCU Member=Component C? 10uF
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k
+Added Member To Class: ClassName=MCU Member=Component R? 1k

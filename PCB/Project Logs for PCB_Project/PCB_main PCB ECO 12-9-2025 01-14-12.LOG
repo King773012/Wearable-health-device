@@ -1,0 +1,4 @@
+Added Component: Designator=D1(SOD323)
+Added Pin To Net: NetName=NetD1_A Pin=D1-A
+Added Pin To Net: NetName=Vbus_in Pin=D1-C
+Added Member To Class: ClassName=MCU_POWER Member=Component D1 SOD-323_Diode

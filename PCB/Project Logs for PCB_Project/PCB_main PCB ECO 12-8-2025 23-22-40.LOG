@@ -1,0 +1,57 @@
+Removed Pin From Net: NetName=BAT+ Pin=C24-1
+Removed Pin From Net: NetName=BAT+ Pin=U10-1
+Removed Pin From Net: NetName=BAT+ Pin=U10-3
+Change Component Comment : Designator=C5 Old Comment=0.1u New Comment=100nF
+Change Component Comment : Designator=C8 Old Comment=0.1u New Comment=100nF
+Change Component Comment : Designator=C9 Old Comment=0.1u New Comment=100nF
+Change Component Comment : Designator=C1 Old Comment=2.2n New Comment=2.2nF
+Change Component Comment : Designator=C3 Old Comment=100n New Comment=100nF
+Change Component Designator: OldDesignator= NewDesignator=50ohm
+Added Component: Designator=C2(CAP_SMD-0402)
+Added Component: Designator=C4(CAP_SMD-0402)
+Added Component: Designator=C6(CAP_SMD-0402)
+Added Component: Designator=C7(CAP_SMD-0402)
+Added Component: Designator=J4(PAD_OLED)
+Added Component: Designator=R5(RES_SMD_0402)
+Added Component: Designator=U2(SOT-23)
+Added Component: Designator=U3(XDCR_MAX30101EFD+)
+Added Pin To Net: NetName=3V3 Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=3V3 Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=NetC6_1 Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=NetC6_1 Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=BAT+ Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J4-1
+Added Pin To Net: NetName=3V3 Pin=J4-2
+Added Pin To Net: NetName=SCL Pin=J4-3
+Added Pin To Net: NetName=SDA Pin=J4-4
+Added Pin To Net: NetName=NetR5_1 Pin=R5-1
+Added Pin To Net: NetName=NetC6_1 Pin=R5-2
+Added Pin To Net: NetName=GND Pin=U2-1
+Added Pin To Net: NetName=3V3 Pin=U2-2
+Added Pin To Net: NetName=NetC6_1 Pin=U2-3
+Added Pin To Net: NetName=SCL Pin=U3-2
+Added Pin To Net: NetName=SDA Pin=U3-3
+Added Pin To Net: NetName=GND Pin=U3-4
+Added Pin To Net: NetName=3V3 Pin=U3-9
+Added Pin To Net: NetName=3V3 Pin=U3-10
+Added Pin To Net: NetName=NetC6_1 Pin=U3-11
+Added Pin To Net: NetName=GND Pin=U3-12
+Added Pin To Net: NetName=NetR5_1 Pin=U3-13
+Added Pin To Net: NetName=NetC24_1 Pin=C24-1
+Added Pin To Net: NetName=NetC24_1 Pin=K1-1
+Added Pin To Net: NetName=NetC24_1 Pin=U10-1
+Added Pin To Net: NetName=NetC24_1 Pin=U10-3
+Added Net: Name=NetC24_1
+Added Member To Class: ClassName=MCU_POWER Member=Component 50ohm Anten-IFA_2.4Ghz
+Added Member To Class: ClassName=Sensor Member=Component C2 10uF
+Added Member To Class: ClassName=Sensor Member=Component C4 100nF
+Added Member To Class: ClassName=Sensor Member=Component C6 100nF
+Added Member To Class: ClassName=Sensor Member=Component C7 10uF
+Added Member To Class: ClassName=Sensor Member=Component J4 OLED_0.93
+Added Member To Class: ClassName=Sensor Member=Component R5 4.7k
+Added Member To Class: ClassName=Sensor Member=Component U2 LDO_1.8V-SMD
+Added Member To Class: ClassName=Sensor Member=Component U3 MAX30102

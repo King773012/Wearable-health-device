@@ -1,0 +1,127 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <title>Login</title>
+
+  <style>
+      body {
+          background: linear-gradient(135deg, #4facfe, #00f2fe);
+          min-height: 100vh;
+      }
+
+      .login-card {
+          border-radius: 18px;
+          background: #ffffff;
+          box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+          overflow: hidden;
+      }
+
+      .input-wrapper {
+          background: #f1f5ff;
+          border-radius: 10px;
+          padding: 12px 14px;
+          display: flex;
+          align-items: center;
+          border: 1px solid #d0d8ff;
+      }
+
+      .input-wrapper i {
+          font-size: 20px;
+          color: #3f51b5;
+          margin-right: 10px;
+      }
+
+      .input-wrapper input {
+          border: none;
+          outline: none;
+          width: 100%;
+          background: transparent;
+          font-size: 16px;
+      }
+
+      .btn-login {
+          padding: 12px 0;
+          font-size: 18px;
+          font-weight: 600;
+          border-radius: 10px;
+      }
+
+      .register-link {
+          font-weight: 600;
+          color: #0d47a1;
+      }
+  </style>
+</head>
+
+<body>
+
+{% block Register %}
+
+<section class="d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+
+  <div class="container">
+    <div class="row justify-content-center">
+
+      <div class="col-lg-10 col-xl-9">
+        <div class="login-card p-4 p-lg-5">
+
+          <div class="row">
+
+            <div class="col-md-6 d-flex flex-column justify-content-center">
+
+                <h2 class="text-center mb-4 fw-bold text-primary">Login</h2>
+
+                <form method="POST">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label class="fw-semibold mb-1">User name</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-user"></i>
+                            <input type="text" name="username" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-semibold mb-1">Password</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" name="password" required>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button class="btn btn-primary w-75 btn-login">Login</button>
+                    </div>
+
+                    <p class="text-center mt-3">
+                        You don't have an account?
+                        <a href="{% url 'register' %}" class="register-link">Register</a>
+                    </p>
+
+                </form>
+            </div>
+
+            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                <img src="{% static 'images/heart.png' %}" class="img-fluid" style="max-height: 380px;">
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+{% endblock Register %}
+
+</body>
+</html>

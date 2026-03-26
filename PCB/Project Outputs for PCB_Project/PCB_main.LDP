@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: E:\TÀI LI?U CO S? NGÀNH\Ð? ÁN 2\Pcb_smartwatch\PCB_Project\PCB_main.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb_main-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=pcb_main-slotholes.txt|DrillLayers=gtl,gbl

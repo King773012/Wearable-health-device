@@ -1,0 +1,55 @@
+Command: ninja all
+[1/21] Building C object esp-idf/SSD1306/CMakeFiles/__idf_SSD1306.dir/SSD1306.c.obj
+[2/21] Building C object esp-idf/MAX30102/CMakeFiles/__idf_MAX30102.dir/max30102.c.obj
+[3/21] Building C object esp-idf/HEART_RATE/CMakeFiles/__idf_HEART_RATE.dir/heart_rate.c.obj
+[4/21] Building C object esp-idf/FALL_MOVE_DETECTION/CMakeFiles/__idf_FALL_MOVE_DETECTION.dir/fall_move_detection.c.obj
+[5/21] Building C object esp-idf/MCP9808/CMakeFiles/__idf_MCP9808.dir/mcp9808.c.obj
+[6/21] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D "D:\Wearable health device\Src\build\bootloader\esp-idf\esptool_py" && D:\ESP-IDF\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/ESP-IDF/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 "D:/Wearable health device/Src/build/bootloader/bootloader.bin""
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[7/21] No install step for 'bootloader'
+[8/21] Completed 'bootloader'
+[9/21] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/sensor.c.obj
+[10/21] Building C object esp-idf/WIFI/CMakeFiles/__idf_WIFI.dir/wifi_esp_mqtt.c.obj
+D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c: In function 'sntp_init_time':
+D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c:38:5: warning: 'sntp_setoperatingmode' is deprecated: use esp_sntp_setoperatingmode() instead [-Wdeprecated-declarations]
+   38 |     sntp_setoperatingmode(SNTP_OPMODE_POLL);
+      |     ^~~~~~~~~~~~~~~~~~~~~
+In file included from D:/Wearable health device/Src/components/WIFI/include/wifi_esp_mqtt.h:8,
+                 from D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c:2:
+D:/ESP-IDF/Espressif/frameworks/esp-idf-v5.5/components/lwip/include/apps/esp_sntp.h:249:6: note: declared here
+  249 | void sntp_setoperatingmode(u8_t operating_mode)
+      |      ^~~~~~~~~~~~~~~~~~~~~
+D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c:39:5: warning: 'sntp_setservername' is deprecated: use esp_sntp_setservername() instead [-Wdeprecated-declarations]
+   39 |     sntp_setservername(0, "pool.ntp.org");
+      |     ^~~~~~~~~~~~~~~~~~
+D:/ESP-IDF/Espressif/frameworks/esp-idf-v5.5/components/lwip/include/apps/esp_sntp.h:263:6: note: declared here
+  263 | void sntp_setservername(u8_t idx, const char *server)
+      |      ^~~~~~~~~~~~~~~~~~
+D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c:40:5: warning: 'sntp_init' is deprecated: use esp_sntp_init() instead [-Wdeprecated-declarations]
+   40 |     sntp_init();
+      |     ^~~~~~~~~
+D:/ESP-IDF/Espressif/frameworks/esp-idf-v5.5/components/lwip/include/apps/esp_sntp.h:269:6: note: declared here
+  269 | void sntp_init(void)
+      |      ^~~~~~~~~
+D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c: In function 'mqtt_event_handler':
+D:/Wearable health device/Src/components/WIFI/wifi_esp_mqtt.c:69:29: warning: unused variable 'event' [-Wunused-variable]
+   69 |     esp_mqtt_event_handle_t event = event_data;
+      |                             ^~~~~
+[11/21] Linking C static library esp-idf\WIFI\libWIFI.a
+[12/21] Linking C static library esp-idf\MAX30102\libMAX30102.a
+[13/21] Linking C static library esp-idf\HEART_RATE\libHEART_RATE.a
+[14/21] Linking C static library esp-idf\SSD1306\libSSD1306.a
+[15/21] Linking C static library esp-idf\MCP9808\libMCP9808.a
+[16/21] Linking C static library esp-idf\FALL_MOVE_DETECTION\libFALL_MOVE_DETECTION.a
+[17/21] Linking C static library esp-idf\main\libmain.a
+[18/21] Generating esp-idf/esp_system/ld/sections.ld
+[19/21] Linking CXX executable sensor.elf
+[20/21] Generating binary image from built executable
+esptool.py v4.9.1
+Creating esp32c3 image...
+Merged 1 ELF section
+Successfully created esp32c3 image.
+Generated D:/Wearable health device/Src/build/sensor.bin
+[21/21] C:\Windows\system32\cmd.exe /C "cd /D "D:\Wearable health device\Src\build\esp-idf\esptool_py" && D:\ESP-IDF\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/ESP-IDF/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "D:/Wearable health device/Src/build/partition_table/partition-table.bin" "D:/Wearable health device/Src/build/sensor.bin""
+sensor.bin binary size 0xf45e0 bytes. Smallest app partition is 0x177000 bytes. 0x82a20 bytes (35%) free.

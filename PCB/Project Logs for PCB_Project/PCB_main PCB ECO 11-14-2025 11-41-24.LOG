@@ -1,0 +1,183 @@
+Removed Pin From Net: NetName=3V3 Pin=C2-1
+Removed Pin From Net: NetName=3V3 Pin=C3-1
+Removed Pin From Net: NetName=3V3 Pin=C4-1
+Removed Pin From Net: NetName=3V3 Pin=C5-2
+Removed Pin From Net: NetName=3V3 Pin=C9-1
+Removed Pin From Net: NetName=3V3 Pin=C10-1
+Removed Pin From Net: NetName=3V3 Pin=C10-2
+Removed Pin From Net: NetName=3V3 Pin=C11-1
+Removed Pin From Net: NetName=3V3 Pin=C11-2
+Removed Pin From Net: NetName=3V3 Pin=C12-1
+Removed Pin From Net: NetName=3V3 Pin=C13-1
+Removed Pin From Net: NetName=3V3 Pin=C13-2
+Removed Pin From Net: NetName=3V3 Pin=C14-1
+Removed Pin From Net: NetName=3V3 Pin=C14-2
+Removed Pin From Net: NetName=XTAL_P Pin=C15-1
+Removed Pin From Net: NetName=3V3 Pin=C15-2
+Removed Pin From Net: NetName=XTAL_N Pin=C16-1
+Removed Pin From Net: NetName=3V3 Pin=C16-2
+Removed Pin From Net: NetName=3V3 Pin=C17-2
+Removed Pin From Net: NetName=3V3 Pin=C18-2
+Removed Pin From Net: NetName=3V3 Pin=C19-1
+Removed Pin From Net: NetName=3V3 Pin=C19-2
+Removed Pin From Net: NetName=3V3 Pin=C20-1
+Removed Pin From Net: NetName=3V3 Pin=C20-2
+Removed Pin From Net: NetName=3V3 Pin=C25-1
+Removed Pin From Net: NetName=3V3 Pin=J2-2
+Removed Pin From Net: NetName=3V3 Pin=R1-2
+Removed Pin From Net: NetName=3V3 Pin=R2-2
+Removed Pin From Net: NetName=3V3 Pin=R6-2
+Removed Pin From Net: NetName=3V3 Pin=R7-2
+Removed Pin From Net: NetName=3V3 Pin=R8-2
+Removed Pin From Net: NetName=3V3 Pin=R9-2
+Removed Pin From Net: NetName=3V3 Pin=R10-1
+Removed Pin From Net: NetName=NetJ3_A5 Pin=R10-2
+Removed Pin From Net: NetName=D- Pin=R11-1
+Removed Pin From Net: NetName=USBD_N Pin=R11-2
+Removed Pin From Net: NetName=D+ Pin=R12-1
+Removed Pin From Net: NetName=USBD_P Pin=R12-2
+Removed Pin From Net: NetName=NetJ3_B5 Pin=R13-1
+Removed Pin From Net: NetName=3V3 Pin=R13-2
+Removed Pin From Net: NetName=3V3 Pin=R14-1
+Removed Pin From Net: NetName=GPIO2 Pin=R14-2
+Removed Pin From Net: NetName=3V3 Pin=R15-1
+Removed Pin From Net: NetName=CHIP_EN Pin=R15-2
+Removed Pin From Net: NetName=3V3 Pin=R16-1
+Removed Pin From Net: NetName=GPIO8 Pin=R16-2
+Removed Pin From Net: NetName=3V3 Pin=R17-1
+Removed Pin From Net: NetName=GPIO9 Pin=R17-2
+Removed Pin From Net: NetName=3V3 Pin=U1-8
+Removed Pin From Net: NetName=3V3 Pin=U1-13
+Removed Pin From Net: NetName=3V3 Pin=U2-2
+Removed Pin From Net: NetName=3V3 Pin=U3-9
+Removed Pin From Net: NetName=3V3 Pin=U3-10
+Removed Pin From Net: NetName=3V3 Pin=U4-5
+Removed Pin From Net: NetName=3V3 Pin=U5-2
+Removed Pin From Net: NetName=3V3 Pin=U5-3
+Removed Pin From Net: NetName=3V3 Pin=U5-11
+Removed Pin From Net: NetName=3V3 Pin=U5-17
+Removed Pin From Net: NetName=3V3 Pin=U5-31
+Removed Pin From Net: NetName=3V3 Pin=U5-32
+Removed Pin From Net: NetName=3V3 Pin=U10-5
+Removed Member From Class: ClassName=MCU_POWER Member=C10
+Removed Member From Class: ClassName=MCU_POWER Member=C11
+Removed Member From Class: ClassName=MCU_POWER Member=C13
+Removed Member From Class: ClassName=MCU_POWER Member=C14
+Removed Member From Class: ClassName=MCU_POWER Member=C15
+Removed Member From Class: ClassName=MCU_POWER Member=C16
+Removed Member From Class: ClassName=MCU_POWER Member=C17
+Removed Member From Class: ClassName=MCU_POWER Member=C18
+Removed Member From Class: ClassName=MCU_POWER Member=C19
+Removed Member From Class: ClassName=MCU_POWER Member=C20
+Removed Member From Class: ClassName=MCU_POWER Member=R10
+Removed Member From Class: ClassName=MCU_POWER Member=R11
+Removed Member From Class: ClassName=MCU_POWER Member=R12
+Removed Member From Class: ClassName=MCU_POWER Member=R13
+Removed Member From Class: ClassName=MCU_POWER Member=R14
+Removed Member From Class: ClassName=MCU_POWER Member=R15
+Removed Member From Class: ClassName=MCU_POWER Member=R16
+Removed Member From Class: ClassName=MCU_POWER Member=R17
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=C?(CAP_SMD-0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Component: Designator=R?(RES_SMD_0402)
+Added Pin To Net: NetName=XTAL_N Pin=C?-1
+Added Pin To Net: NetName=XTAL_P Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=C?-2
+Added Pin To Net: NetName=3V3 Pin=R?-1
+Added Pin To Net: NetName=CHIP_EN Pin=R?-1
+Added Pin To Net: NetName=GPIO2 Pin=R?-1
+Added Pin To Net: NetName=GPIO8 Pin=R?-1
+Added Pin To Net: NetName=GPIO9 Pin=R?-1
+Added Pin To Net: NetName=NetJ3_A5 Pin=R?-1
+Added Pin To Net: NetName=USBD_N Pin=R?-1
+Added Pin To Net: NetName=USBD_P Pin=R?-1
+Added Pin To Net: NetName=3V3 Pin=R?-2
+Added Pin To Net: NetName=D+ Pin=R?-2
+Added Pin To Net: NetName=D- Pin=R?-2
+Added Pin To Net: NetName=NetJ3_B5 Pin=R?-2
+Change Net Name : Old Net Name=3V3 New Net Name=GND
+Added Pin To Net: NetName=3V3 Pin=C2-1
+Added Pin To Net: NetName=3V3 Pin=C3-1
+Added Pin To Net: NetName=3V3 Pin=C4-1
+Added Pin To Net: NetName=3V3 Pin=C5-2
+Added Pin To Net: NetName=3V3 Pin=C9-1
+Added Pin To Net: NetName=3V3 Pin=C12-1
+Added Pin To Net: NetName=3V3 Pin=C25-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=C?-1
+Added Pin To Net: NetName=3V3 Pin=J2-2
+Added Pin To Net: NetName=3V3 Pin=R1-2
+Added Pin To Net: NetName=3V3 Pin=R2-2
+Added Pin To Net: NetName=3V3 Pin=R6-2
+Added Pin To Net: NetName=3V3 Pin=R7-2
+Added Pin To Net: NetName=3V3 Pin=R8-2
+Added Pin To Net: NetName=3V3 Pin=R9-2
+Added Pin To Net: NetName=3V3 Pin=R?-2
+Added Pin To Net: NetName=3V3 Pin=R?-2
+Added Pin To Net: NetName=3V3 Pin=R?-2
+Added Pin To Net: NetName=3V3 Pin=R?-2
+Added Pin To Net: NetName=3V3 Pin=U1-8
+Added Pin To Net: NetName=3V3 Pin=U1-13
+Added Pin To Net: NetName=3V3 Pin=U2-2
+Added Pin To Net: NetName=3V3 Pin=U3-9
+Added Pin To Net: NetName=3V3 Pin=U3-10
+Added Pin To Net: NetName=3V3 Pin=U4-5
+Added Pin To Net: NetName=3V3 Pin=U5-2
+Added Pin To Net: NetName=3V3 Pin=U5-3
+Added Pin To Net: NetName=3V3 Pin=U5-11
+Added Pin To Net: NetName=3V3 Pin=U5-17
+Added Pin To Net: NetName=3V3 Pin=U5-31
+Added Pin To Net: NetName=3V3 Pin=U5-32
+Added Pin To Net: NetName=3V3 Pin=U10-5
+Added Net: Name=3V3
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=U5-18
+Added Net: Name=NetC?_1
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 15pF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 10nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 100nF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 1uF
+Added Member To Class: ClassName=MCU_POWER Member=Component C? 15pF
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 5.1k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 10k
+Added Member To Class: ClassName=MCU_POWER Member=Component R? 10k
+Added Rule: Name=Schematic Supply Nets_2
